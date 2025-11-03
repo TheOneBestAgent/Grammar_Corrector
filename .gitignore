@@ -1,0 +1,62 @@
+# Test files and generated content
+00001.txt
+corrected_v2.txt
+corrected_with_review.txt
+corrected.txt
+sample_corrected_new.txt
+sample_corrected.txt
+sample_test_corrected.txt
+sample_test.txt
+test_review.txt
+
+# Database files and backups
+*.db
+*.db-bak
+proofreader.db
+backup_*.db
+
+# Output directories and generated content
+batch_output/
+gpu_test_output/
+corrected_*/
+test_*/
+
+# Python cache and environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Pytest cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Log files
+*.log
+
+# Model cache directories
+models/
+transformers_cache/

@@ -1,0 +1,12 @@
+torch>=1.13.0
+transformers>=4.30.0
+sentencepiece
+sentence-transformers
+language-tool-python
+nltk
+spacy
+datasets
+gradio
+pytest
+black
+flake8

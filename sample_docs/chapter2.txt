@@ -1,0 +1,11 @@
+Chapter 2: Machine Learning Fundamentals
+
+Machine learning represents a subset of artificial intelligence that focuses on the development of algorithms capable of learning and making decisions from data.
+
+There are three primary types of machine learning approaches: supervised learning, unsupervised learning, and reinforcement learning. Each approach serves different purposes and is suited for various types of problems.
+
+In supervised learning, the algorithm learns from labeled examples to make predictions about new, unseen data. This technique is commonly used in classification and regression tasks.
+
+Unsupervised learning, on the other hand, deals with finding hidden patterns in data without labeled examples. Clustering and dimensionality reduction are typical applications of this approach.
+
+Reinforcement learning involves an agent learning to make decisions by performing actions in an environment and receiving rewards or penalties based on the outcomes.
